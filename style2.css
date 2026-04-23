@@ -1,0 +1,42 @@
+.nav-vertical {
+    width: 200px;
+}
+.item {
+    position: relative; 
+}
+.pt {
+    background: #e3e3e3;
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+    border: 0.5px solid #ccc;
+    padding: 15px;
+    color: black;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-align: center;
+}
+.pt:hover {
+    background: #cccccc;
+}
+.drop {
+    position: absolute;
+    display: none;
+    top: 0;
+    left: 100%; 
+    width: 200px;
+    z-index: 10;
+}
+.item:hover .drop {
+    display: block;
+}
+.drop_item {
+    text-decoration: none;
+    display: block;
+    background: #eeeeee;
+    color: black;
+    padding: 10px 20px;
+}
+.drop_item:hover {
+    background: #cccccc;
+}

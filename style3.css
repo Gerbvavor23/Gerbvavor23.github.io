@@ -1,0 +1,37 @@
+.nav-accordion {
+    width: 250px;
+}
+.pt {
+    background: #e3e3e3;
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+    padding: 15px;
+    color: black;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-align: center;
+    border-bottom: 1px solid #bbb;
+}
+.pt:hover {
+    background: #cccccc;
+}
+.submenu {
+    display: none; 
+    background-color: #f9f9f9;
+}
+.item:hover .submenu {
+    display: block; 
+}
+.sub_item {
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    color: #333;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 16px;
+}
+.sub_item:hover {
+    background-color: #e0e0e0;
+}
